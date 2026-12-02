@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  @apply bg-white text-[13px] text-neutral-900 select-none dark:bg-neutral-900 dark:text-neutral-100;
+}
